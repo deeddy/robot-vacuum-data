@@ -1,0 +1,141 @@
+name,brand,model,suction_pa,navigation,self_empty_dock,mop,valetudo_rootable,cloud_free,root_method,obstacle_avoidance,battery_min,chipset,url
+"Bissell FlexClean FurForce",Bissell,"Bissell FlexClean FurForce",,LiDAR,Yes,,No,"Cloud only",none,,180,,https://www.vacpicks.com/vacuums/bissell-flexclean-furforce/
+"Cecotec Conga 3290",Cecotec,"Cecotec Conga 3290",2700,LiDAR,No,vibrating,Yes,Local,"ADB (no soldering)",none,150,3irobotix,https://www.vacpicks.com/vacuums/cecotec-conga-3290/
+"Cecotec Conga 3790",Cecotec,"Cecotec Conga 3790",2700,LiDAR,No,vibrating,Yes,Local,"ADB (no soldering)",none,150,3irobotix,https://www.vacpicks.com/vacuums/cecotec-conga-3790/
+"Commodore CVR 200",Commodore,"Commodore CVR 200",2000,LiDAR,No,vibrating,Yes,Local,"ADB (no soldering)",none,150,3irobotix,https://www.vacpicks.com/vacuums/commodore-cvr-200/
+"Dreame Aqua10 Ultra Roller",Dreame,"Dreame Aqua10 Ultra Roller",30000,LiDAR,Yes,roller,No,"Cloud only",none,"AI camera",,,https://www.vacpicks.com/vacuums/dreame-aqua10-ultra-roller/
+"Dreame D10s Plus",Dreame,"Dreame D10s Plus",5000,LiDAR,Yes,vibrating,Yes,Local,"Fastboot (open case)",none,150,"Allwinner A133",https://www.vacpicks.com/vacuums/dreame-d10s-plus/
+"Dreame D10s Pro",Dreame,"Dreame D10s Pro",5000,LiDAR,No,vibrating,Yes,Local,"Fastboot (open case)",none,150,"Allwinner A133",https://www.vacpicks.com/vacuums/dreame-d10s-pro/
+"Dreame D20 Air Plus",Dreame,"Dreame D20 Air Plus",20000,,Yes,,No,"Cloud only",none,,150,,https://www.vacpicks.com/vacuums/dreame-d20-air-plus/
+"Dreame D20 Plus",Dreame,"Dreame D20 Plus",13000,LiDAR,Yes,,No,"Cloud only",none,,,,https://www.vacpicks.com/vacuums/dreame-d20-plus/
+"Dreame D20 Pro Plus",Dreame,"Dreame D20 Pro Plus",13000,LiDAR,Yes,,No,"Cloud only",none,,,,https://www.vacpicks.com/vacuums/dreame-d20-pro-plus/
+"Dreame D30 Ultra CE",Dreame,"Dreame D30 Ultra CE",25000,LiDAR,Yes,rotating-lift,No,"Cloud only",none,,,,https://www.vacpicks.com/vacuums/dreame-d30-ultra-ce/
+"Dreame D9",Dreame,"Dreame D9",3000,LiDAR,No,vibrating,Yes,Local,"UART (solder)",none,150,"Allwinner R828",https://www.vacpicks.com/vacuums/dreame-d9/
+"Dreame D9 Pro",Dreame,"Dreame D9 Pro",4000,LiDAR,No,vibrating,Yes,Local,"UART (solder)",none,150,"Allwinner R828",https://www.vacpicks.com/vacuums/dreame-d9-pro/
+"Dreame F9",Dreame,"Dreame F9",2500,LiDAR,No,vibrating,Yes,Local,"UART (solder)",none,150,"Allwinner R828",https://www.vacpicks.com/vacuums/dreame-f9/
+"Dreame L10 Pro",Dreame,"Dreame L10 Pro",4000,LiDAR,No,vibrating,Yes,Local,"UART (solder)","3D structured light",150,"Allwinner A133",https://www.vacpicks.com/vacuums/dreame-l10-pro/
+"Dreame L10s Pro Ultra Heat",Dreame,"Dreame L10s Pro Ultra Heat",7000,LiDAR,Yes,rotating-lift,Yes,Local,"Fastboot (open case)","3D structured light",210,"Allwinner A133",https://www.vacpicks.com/vacuums/dreame-l10s-pro-ultra-heat/
+"Dreame L10s Ultra",Dreame,"Dreame L10s Ultra",5300,LiDAR,Yes,rotating-lift,Yes,Local,"Fastboot (open case)","3D structured light",210,"Allwinner A133",https://www.vacpicks.com/vacuums/dreame-l10s-ultra/
+"Dreame L10s Ultra Gen 2",Dreame,"Dreame L10s Ultra Gen 2",10000,LiDAR,Yes,rotating-lift,No,"Cloud only",none,"3D structured light",240,,https://www.vacpicks.com/vacuums/dreame-l10s-ultra-gen-2/
+"Dreame L20 Ultra",Dreame,"Dreame L20 Ultra",7000,LiDAR,Yes,rotating-lift,Partial,Partial,"Fastboot (open case)","3D structured light",210,"Allwinner A133",https://www.vacpicks.com/vacuums/dreame-l20-ultra/
+"Dreame L40 Ultra",Dreame,"Dreame L40 Ultra",11000,LiDAR,Yes,rotating-lift,Yes,Local,"Fastboot (open case)","3D structured light",210,"Allwinner A133",https://www.vacpicks.com/vacuums/dreame-l40-ultra/
+"Dreame L40 Ultra Gen 2",Dreame,"Dreame L40 Ultra Gen 2",25000,LiDAR,Yes,,No,"Cloud only",none,"3D structured light",231,,https://www.vacpicks.com/vacuums/dreame-l40-ultra-gen-2/
+"Dreame L40s Ultra",Dreame,"Dreame L40s Ultra",19000,LiDAR,Yes,rotating-lift,No,"Cloud only",none,,,,https://www.vacpicks.com/vacuums/dreame-l40s-ultra/
+"Dreame L40s Ultra AE",Dreame,"Dreame L40s Ultra AE",19000,LiDAR,Yes,rotating-lift,No,"Cloud only",none,"3D + AI camera",,,https://www.vacpicks.com/vacuums/dreame-l40s-ultra-ae/
+"Dreame L50 Ultra",Dreame,"Dreame L50 Ultra",19500,LiDAR,Yes,rotating-lift,No,"Cloud only",none,"3D + AI camera",,,https://www.vacpicks.com/vacuums/dreame-l50-ultra/
+"Dreame L60 Pro Ultra",Dreame,"Dreame L60 Pro Ultra",35000,LiDAR,Yes,rotating-lift,No,"Cloud only",none,"AI camera",,,https://www.vacpicks.com/vacuums/dreame-l60-pro-ultra/
+"Dreame W10",Dreame,"Dreame W10",4000,LiDAR,Yes,rotating-lift,Yes,Local,"UART (solder)",none,150,"Allwinner A133",https://www.vacpicks.com/vacuums/dreame-w10/
+"Dreame W10 Pro",Dreame,"Dreame W10 Pro",4000,LiDAR,Yes,rotating-lift,Yes,Local,"Fastboot (open case)",none,150,"Allwinner A133",https://www.vacpicks.com/vacuums/dreame-w10-pro/
+"Dreame X30 Ultra",Dreame,"Dreame X30 Ultra",8300,LiDAR,Yes,rotating-lift,Yes,Local,"Fastboot (open case)","3D structured light",210,"Allwinner A133",https://www.vacpicks.com/vacuums/dreame-x30-ultra/
+"Dreame X40 Master",Dreame,"Dreame X40 Master",12000,LiDAR,Yes,rotating-lift,Yes,Local,"Fastboot (open case)","3D structured light",210,"Allwinner A133",https://www.vacpicks.com/vacuums/dreame-x40-master/
+"Dreame X40 Ultra",Dreame,"Dreame X40 Ultra",12000,LiDAR,Yes,rotating-lift,Yes,Local,"Fastboot (open case)","3D structured light",210,"Allwinner A133",https://www.vacpicks.com/vacuums/dreame-x40-ultra/
+"Dreame X50 Ultra Complete",Dreame,"Dreame X50 Ultra Complete",20000,LiDAR,Yes,rotating-lift,No,"Cloud only",none,"3D + AI camera",,,https://www.vacpicks.com/vacuums/dreame-x50-ultra-complete/
+"Dreame X60 Max Ultra Complete",Dreame,"Dreame X60 Max Ultra Complete",35000,LiDAR,Yes,rotating-lift,No,"Cloud only",none,"AI camera",,,https://www.vacpicks.com/vacuums/dreame-x60-max-ultra-complete/
+"Dreame Z10 Pro",Dreame,"Dreame Z10 Pro",4000,LiDAR,Yes,vibrating,Yes,Local,"UART (solder)","3D structured light",150,"Allwinner A133",https://www.vacpicks.com/vacuums/dreame-z10-pro/
+"Dyson 360 Vis Nav",Dyson,"Dyson 360 Vis Nav",,vSLAM,No,none,No,"Cloud only",none,,,,https://www.vacpicks.com/vacuums/dyson-360-vis-nav/
+"Dyson R3 Nurovi Spot+Scrub",Dyson,"Dyson R3 Nurovi Spot+Scrub",30000,,No,roller,No,"Cloud only",none,,,,https://www.vacpicks.com/vacuums/dyson-r3-nurovi-spotscrub/
+"Ecovacs Deebot T10 Omni",Ecovacs,"Ecovacs Deebot T10 Omni",5000,LiDAR,Yes,rotating,No,"Cloud only",none,,,,https://www.vacpicks.com/vacuums/ecovacs-deebot-t10-omni/
+"Ecovacs Deebot T90 Max",Ecovacs,"Ecovacs Deebot T90 Max",30000,LiDAR,Yes,roller,No,"Cloud only",none,,,,https://www.vacpicks.com/vacuums/ecovacs-deebot-t90-max/
+"Ecovacs Deebot T90 Pro Omni",Ecovacs,"Ecovacs Deebot T90 Pro Omni",30000,LiDAR,Yes,roller,No,"Cloud only",none,,,,https://www.vacpicks.com/vacuums/ecovacs-deebot-t90-pro-omni/
+"Ecovacs Deebot T90S Pro",Ecovacs,"Ecovacs Deebot T90S Pro",40000,LiDAR,No,roller,No,"Cloud only",none,,,,https://www.vacpicks.com/vacuums/ecovacs-deebot-t90s-pro/
+"Ecovacs Deebot X12S OmniCyclone",Ecovacs,"Ecovacs Deebot X12S OmniCyclone",,LiDAR,Yes,roller,No,"Cloud only",none,,,,https://www.vacpicks.com/vacuums/ecovacs-deebot-x12s-omnicyclone/
+"Ecovacs Deebot X2 Omni",Ecovacs,"Ecovacs Deebot X2 Omni",8000,LiDAR,Yes,rotating-lift,No,"Cloud only",none,"3D + AI camera",210,,https://www.vacpicks.com/vacuums/ecovacs-deebot-x2-omni/
+"Ecovacs Deebot X8 Pro Omni",Ecovacs,"Ecovacs Deebot X8 Pro Omni",18000,LiDAR,Yes,roller,No,"Cloud only",none,"3D + AI camera",291,,https://www.vacpicks.com/vacuums/ecovacs-deebot-x8-pro-omni/
+"Eufy C10",Eufy,"Eufy C10",,LiDAR,Yes,none,No,"Cloud only",none,,,,https://www.vacpicks.com/vacuums/eufy-c10/
+"Eufy Omni C28",Eufy,"Eufy Omni C28",15000,,Yes,roller,No,"Cloud only",none,,,,https://www.vacpicks.com/vacuums/eufy-omni-c28/
+"Eufy Omni E28",Eufy,"Eufy Omni E28",20000,LiDAR,Yes,roller,No,"Cloud only",none,"AI camera",216,,https://www.vacpicks.com/vacuums/eufy-omni-e28/
+"Eufy Omni E35",Eufy,"Eufy Omni E35",35000,,Yes,roller,No,"Cloud only",none,,,,https://www.vacpicks.com/vacuums/eufy-omni-e35/
+"Eufy Omni S2",Eufy,"Eufy Omni S2",30000,,Yes,roller,No,"Cloud only",none,,,,https://www.vacpicks.com/vacuums/eufy-omni-s2/
+"Eufy X10 Pro Omni",Eufy,"Eufy X10 Pro Omni",8000,LiDAR,Yes,rotating,No,"Cloud only",none,"3D ToF",180,,https://www.vacpicks.com/vacuums/eufy-x10-pro-omni/
+"Eureka E20 Evo Plus",Eureka,"Eureka E20 Evo Plus",8000,LiDAR,Yes,rotating-lift,Yes,Local,"ADB (no soldering)","3D structured light",180,,https://www.vacpicks.com/vacuums/eureka-e20-evo-plus/
+"Eureka E20 Plus",Eureka,"Eureka E20 Plus",8000,LiDAR,Yes,rotating-lift,Yes,Local,"ADB (no soldering)","3D structured light",180,,https://www.vacpicks.com/vacuums/eureka-e20-plus/
+"Eureka J12 Ultra",Eureka,"Eureka J12 Ultra",5500,LiDAR,Yes,vibrating,Yes,Local,"ADB (no soldering)","AI camera",180,,https://www.vacpicks.com/vacuums/eureka-j12-ultra/
+"Eureka J15 Max Ultra",Eureka,"Eureka J15 Max Ultra",22000,LiDAR,Yes,rotating-lift,Yes,Local,"ADB (no soldering)","AI camera + IR",180,,https://www.vacpicks.com/vacuums/eureka-j15-max-ultra/
+"Eureka J15 Pro Ultra",Eureka,"Eureka J15 Pro Ultra",16200,LiDAR,Yes,rotating-lift,Yes,Local,"ADB (no soldering)","AI camera",180,,https://www.vacpicks.com/vacuums/eureka-j15-pro-ultra/
+"Eureka J15 Ultra",Eureka,"Eureka J15 Ultra",19000,LiDAR,Yes,rotating-lift,Yes,Local,"ADB (no soldering)","AI camera",180,,https://www.vacpicks.com/vacuums/eureka-j15-ultra/
+"IKOHS Netbot LS22",IKOHS,"IKOHS Netbot LS22",2700,LiDAR,No,vibrating,Yes,Local,"ADB (no soldering)",none,150,3irobotix,https://www.vacpicks.com/vacuums/ikohs-netbot-ls22/
+"ILIFE A30s",ILIFE,"ILIFE A30s",10000,LiDAR,No,none,No,"Cloud only",none,,150,,https://www.vacpicks.com/vacuums/ilife-a30s/
+"ILIFE A30s Plus",ILIFE,"ILIFE A30s Plus",10000,LiDAR,Yes,none,No,"Cloud only",none,,150,,https://www.vacpicks.com/vacuums/ilife-a30s-plus/
+"ILIFE V2",ILIFE,"ILIFE V2",,,No,,No,"Cloud only",none,,120,,https://www.vacpicks.com/vacuums/ilife-v2/
+"ILIFE V5s Max",ILIFE,"ILIFE V5s Max",4000,gyro,No,,No,"Cloud only",none,,,,https://www.vacpicks.com/vacuums/ilife-v5s-max/
+"iRobot Roomba 105 Combo",iRobot,"iRobot Roomba 105 Combo",7000,LiDAR,No,static,No,"Cloud only",none,,,,https://www.vacpicks.com/vacuums/irobot-roomba-105-combo/
+"iRobot Roomba 105 Vac",iRobot,"iRobot Roomba 105 Vac",7000,LiDAR,No,none,No,"Cloud only",none,,,,https://www.vacpicks.com/vacuums/irobot-roomba-105-vac/
+"iRobot Roomba 115X Combo",iRobot,"iRobot Roomba 115X Combo",15000,LiDAR,No,static,No,"Cloud only",none,,,,https://www.vacpicks.com/vacuums/irobot-roomba-115x-combo/
+"iRobot Roomba 205 DustCompactor Vac",iRobot,"iRobot Roomba 205 DustCompactor Vac",,LiDAR,No,none,No,"Cloud only",none,,,,https://www.vacpicks.com/vacuums/irobot-roomba-205-dustcompactor-vac/
+"iRobot Roomba 505X Combo",iRobot,"iRobot Roomba 505X Combo",,,Yes,rotating-lift,No,"Cloud only",none,"AI camera",,,https://www.vacpicks.com/vacuums/irobot-roomba-505x-combo/
+"iRobot Roomba Combo 10 Max",iRobot,"iRobot Roomba Combo 10 Max",,vSLAM,Yes,static,No,"Cloud only",none,"front AI camera",175,,https://www.vacpicks.com/vacuums/irobot-roomba-combo-10-max/
+"iRobot Roomba Combo i5+",iRobot,"iRobot Roomba Combo i5+",,,Yes,static,No,"Cloud only",none,,,,https://www.vacpicks.com/vacuums/irobot-roomba-combo-i5/
+"iRobot Roomba Combo j5",iRobot,"iRobot Roomba Combo j5",,vSLAM,No,static,No,"Cloud only",none,"front AI camera",,,https://www.vacpicks.com/vacuums/irobot-roomba-combo-j5/
+"iRobot Roomba Combo j9+",iRobot,"iRobot Roomba Combo j9+",,vSLAM,Yes,rotating,No,"Cloud only",none,"front AI camera",120,,https://www.vacpicks.com/vacuums/irobot-roomba-combo-j9/
+"iRobot Roomba j7+",iRobot,"iRobot Roomba j7+",,vSLAM,Yes,none,No,"Cloud only",none,"front AI camera",,,https://www.vacpicks.com/vacuums/irobot-roomba-j7/
+"iRobot Roomba Max 715",iRobot,"iRobot Roomba Max 715",30000,,Yes,none,No,"Cloud only",none,"front AI camera",,,https://www.vacpicks.com/vacuums/irobot-roomba-max-715/
+"iRobot Roomba Max 875",iRobot,"iRobot Roomba Max 875",35000,LiDAR,Yes,roller,No,"Cloud only",none,,,,https://www.vacpicks.com/vacuums/irobot-roomba-max-875/
+"iRobot Roomba Plus 405 Combo",iRobot,"iRobot Roomba Plus 405 Combo",7000,LiDAR,Yes,rotating-lift,No,"Cloud only",none,none,,,https://www.vacpicks.com/vacuums/irobot-roomba-plus-405-combo/
+"iRobot Roomba Plus 415X Combo",iRobot,"iRobot Roomba Plus 415X Combo",20000,,Yes,rotating-lift,No,"Cloud only",none,,,,https://www.vacpicks.com/vacuums/irobot-roomba-plus-415x-combo/
+"iRobot Roomba Plus 515 Combo",iRobot,"iRobot Roomba Plus 515 Combo",22000,LiDAR,Yes,rotating-lift,No,"Cloud only",none,,,,https://www.vacpicks.com/vacuums/irobot-roomba-plus-515-combo/
+"iRobot Roomba Plus 575 Combo",iRobot,"iRobot Roomba Plus 575 Combo",25000,,Yes,,No,"Cloud only",none,"front AI camera",,,https://www.vacpicks.com/vacuums/irobot-roomba-plus-575-combo/
+"iRobot Roomba Plus 678",iRobot,"iRobot Roomba Plus 678",30000,LiDAR,No,roller,No,"Cloud only",none,"AI camera",,,https://www.vacpicks.com/vacuums/irobot-roomba-plus-678/
+"Lefant M2 Plus",Lefant,"Lefant M2 Plus",6000,LiDAR,Yes,,No,"Cloud only",none,"PSD sensor",140,,https://www.vacpicks.com/vacuums/lefant-m2-plus/
+"Lefant M210 Omni",Lefant,"Lefant M210 Omni",20000,,No,roller,No,"Cloud only",none,,,,https://www.vacpicks.com/vacuums/lefant-m210-omni/
+"Lefant M310",Lefant,"Lefant M310",4500,,No,,No,"Cloud only",none,"PSD sensor",160,,https://www.vacpicks.com/vacuums/lefant-m310/
+"Lefant M310 Ultra",Lefant,"Lefant M310 Ultra",6000,LiDAR,No,,No,"Cloud only",none,"PSD sensor",170,,https://www.vacpicks.com/vacuums/lefant-m310-ultra/
+"MOVA P10 Pro Ultra",MOVA,"MOVA P10 Pro Ultra",19000,LiDAR,Yes,rotating-lift,Yes,Local,"Fastboot (open case)","3D structured light",180,"Allwinner A133",https://www.vacpicks.com/vacuums/mova-p10-pro-ultra/
+"MOVA P10 Pro Ultra Gen 2",MOVA,"MOVA P10 Pro Ultra Gen 2",26000,LiDAR,Yes,rotating-lift,No,"Cloud only",none,,,,https://www.vacpicks.com/vacuums/mova-p10-pro-ultra-gen-2/
+"MOVA P50 Pro Ultra",MOVA,"MOVA P50 Pro Ultra",19000,LiDAR,Yes,rotating-lift,No,"Cloud only",none,,,,https://www.vacpicks.com/vacuums/mova-p50-pro-ultra/
+"MOVA S20 Ultra",MOVA,"MOVA S20 Ultra",8300,LiDAR,Yes,roller,Yes,Local,"Fastboot (open case)","3D structured light",180,"Allwinner A133",https://www.vacpicks.com/vacuums/mova-s20-ultra/
+"MOVA V50 Ultra Complete",MOVA,"MOVA V50 Ultra Complete",24000,LiDAR,Yes,rotating-lift,Yes,Local,"Fastboot (open case)",,210,,https://www.vacpicks.com/vacuums/mova-v50-ultra-complete/
+"MOVA Z500",MOVA,"MOVA Z500",4000,LiDAR,No,vibrating,Yes,Local,"UART (solder)",none,150,"Allwinner A133",https://www.vacpicks.com/vacuums/mova-z500/
+"MOVA Z60 Ultra Roller Complete",MOVA,"MOVA Z60 Ultra Roller Complete",28000,LiDAR,Yes,roller,Yes,Local,"Fastboot (open case)",,,,https://www.vacpicks.com/vacuums/mova-z60-ultra-roller-complete/
+"Narwal Flow 2",Narwal,"Narwal Flow 2",31000,,Yes,roller,No,"Cloud only",none,"AI camera",,,https://www.vacpicks.com/vacuums/narwal-flow-2/
+"Narwal Freo 20",Narwal,"Narwal Freo 20",31000,,Yes,roller,No,"Cloud only",none,"AI camera",,,https://www.vacpicks.com/vacuums/narwal-freo-20/
+"Narwal Freo 20 Edge",Narwal,"Narwal Freo 20 Edge",31000,,Yes,roller,No,"Cloud only",none,,,,https://www.vacpicks.com/vacuums/narwal-freo-20-edge/
+"Narwal Freo X Ultra",Narwal,"Narwal Freo X Ultra",8200,LiDAR,Yes,rotating-lift,No,"Cloud only",none,"3D structured light",210,,https://www.vacpicks.com/vacuums/narwal-freo-x-ultra/
+"Narwal Freo X10 Pro",Narwal,"Narwal Freo X10 Pro",11000,LiDAR,Yes,rotating-lift,No,"Cloud only",none,,,,https://www.vacpicks.com/vacuums/narwal-freo-x10-pro/
+"Narwal Freo Z10 Turbo",Narwal,"Narwal Freo Z10 Turbo",25000,LiDAR,Yes,rotating-lift,No,"Cloud only",none,,,,https://www.vacpicks.com/vacuums/narwal-freo-z10-turbo/
+"Proscenic M6 Pro",Proscenic,"Proscenic M6 Pro",2700,LiDAR,No,vibrating,Yes,Local,"ADB (no soldering)",none,150,3irobotix,https://www.vacpicks.com/vacuums/proscenic-m6-pro/
+"Roborock Q10 S5+",Roborock,"Roborock Q10 S5+",10000,LiDAR,Yes,sonic,No,"Cloud only",none,,,,https://www.vacpicks.com/vacuums/roborock-q10-s5/
+"Roborock Q7 M5+",Roborock,"Roborock Q7 M5+",10000,LiDAR,Yes,,No,"Cloud only",none,,,,https://www.vacpicks.com/vacuums/roborock-q7-m5/
+"Roborock Q7 Max",Roborock,"Roborock Q7 Max",4200,LiDAR,Yes,vibrating,Partial,Partial,"Full teardown",none,180,"Allwinner R329",https://www.vacpicks.com/vacuums/roborock-q7-max/
+"Roborock Qrevo 2 Pro",Roborock,"Roborock Qrevo 2 Pro",20000,LiDAR,Yes,rotating-lift,No,"Cloud only",none,,,,https://www.vacpicks.com/vacuums/roborock-qrevo-2-pro/
+"Roborock Qrevo 2 Pro Set",Roborock,"Roborock Qrevo 2 Pro Set",25000,LiDAR,Yes,rotating-lift,No,"Cloud only",none,,,,https://www.vacpicks.com/vacuums/roborock-qrevo-2-pro-set/
+"Roborock Qrevo Curv",Roborock,"Roborock Qrevo Curv",18500,LiDAR,Yes,rotating-lift,No,"Cloud only",none,"3D + AI camera",180,,https://www.vacpicks.com/vacuums/roborock-qrevo-curv/
+"Roborock Qrevo Curv 2 Flow",Roborock,"Roborock Qrevo Curv 2 Flow",20000,LiDAR,Yes,roller,No,"Cloud only",none,"3D + AI camera",,,https://www.vacpicks.com/vacuums/roborock-qrevo-curv-2-flow/
+"Roborock Qrevo CurvX",Roborock,"Roborock Qrevo CurvX",22000,LiDAR,Yes,rotating-lift,No,"Cloud only",none,"AI camera",,,https://www.vacpicks.com/vacuums/roborock-qrevo-curvx/
+"Roborock Qrevo Edge 3 Pro",Roborock,"Roborock Qrevo Edge 3 Pro",36000,LiDAR,Yes,rotating-lift,No,"Cloud only",none,,,,https://www.vacpicks.com/vacuums/roborock-qrevo-edge-3-pro/
+"Roborock Qrevo Master",Roborock,"Roborock Qrevo Master",10000,LiDAR,Yes,rotating-lift,No,"Cloud only",none,"3D + AI camera",180,,https://www.vacpicks.com/vacuums/roborock-qrevo-master/
+"Roborock Qrevo S Pro",Roborock,"Roborock Qrevo S Pro",18500,LiDAR,Yes,rotating-lift,No,"Cloud only",none,,,,https://www.vacpicks.com/vacuums/roborock-qrevo-s-pro/
+"Roborock S4",Roborock,"Roborock S4",2000,LiDAR,No,none,Yes,Local,"Full teardown",none,150,"Allwinner R16",https://www.vacpicks.com/vacuums/roborock-s4/
+"Roborock S4 Max",Roborock,"Roborock S4 Max",2000,LiDAR,No,none,Yes,Local,"Full teardown",none,150,"Allwinner R16",https://www.vacpicks.com/vacuums/roborock-s4-max/
+"Roborock S5",Roborock,"Roborock S5",2000,LiDAR,No,vibrating,Yes,Local,OTA,none,150,"Allwinner R16",https://www.vacpicks.com/vacuums/roborock-s5/
+"Roborock S5 Max",Roborock,"Roborock S5 Max",2000,LiDAR,No,vibrating,Yes,Local,"Full teardown",none,150,"Allwinner R16",https://www.vacpicks.com/vacuums/roborock-s5-max/
+"Roborock S6",Roborock,"Roborock S6",2000,LiDAR,No,vibrating,Yes,Local,"Full teardown",none,180,"Allwinner R16",https://www.vacpicks.com/vacuums/roborock-s6/
+"Roborock S6 Pure",Roborock,"Roborock S6 Pure",2000,LiDAR,No,vibrating,Yes,Local,"Full teardown",none,150,"Allwinner R16",https://www.vacpicks.com/vacuums/roborock-s6-pure/
+"Roborock S7",Roborock,"Roborock S7",2500,LiDAR,No,sonic,Yes,Local,"Full teardown",none,180,"Allwinner R329",https://www.vacpicks.com/vacuums/roborock-s7/
+"Roborock S7 Pro Ultra",Roborock,"Roborock S7 Pro Ultra",5100,LiDAR,Yes,sonic,Yes,Local,"Full teardown",none,180,"Allwinner R329",https://www.vacpicks.com/vacuums/roborock-s7-pro-ultra/
+"Roborock S8 MaxV Ultra",Roborock,"Roborock S8 MaxV Ultra",10000,LiDAR,Yes,sonic,No,"Cloud only",none,"3D + AI camera",180,,https://www.vacpicks.com/vacuums/roborock-s8-maxv-ultra/
+"Roborock S8 Pro Ultra",Roborock,"Roborock S8 Pro Ultra",6000,LiDAR,Yes,sonic,No,"Cloud only",none,"3D structured light",180,,https://www.vacpicks.com/vacuums/roborock-s8-pro-ultra/
+"Roborock Saros 10",Roborock,"Roborock Saros 10",22000,LiDAR,Yes,sonic,No,"Cloud only",none,"3D + AI camera",180,,https://www.vacpicks.com/vacuums/roborock-saros-10/
+"Roborock Saros 10R",Roborock,"Roborock Saros 10R",22000,LiDAR,Yes,rotating-lift,No,"Cloud only",none,"3D + AI camera",180,,https://www.vacpicks.com/vacuums/roborock-saros-10r/
+"Roborock Saros 20",Roborock,"Roborock Saros 20",36000,LiDAR,Yes,rotating-lift,No,"Cloud only",none,"3D + AI camera",,,https://www.vacpicks.com/vacuums/roborock-saros-20/
+"Roborock Saros Z70",Roborock,"Roborock Saros Z70",22000,LiDAR,Yes,rotating-lift,No,"Cloud only",none,,,,https://www.vacpicks.com/vacuums/roborock-saros-z70/
+"Shark AI Ultra",Shark,"Shark AI Ultra",,LiDAR,Yes,none,No,"Cloud only",none,,,,https://www.vacpicks.com/vacuums/shark-ai-ultra/
+"Shark Matrix Plus 2-in-1",Shark,"Shark Matrix Plus 2-in-1",,LiDAR,Yes,sonic,No,"Cloud only",none,,110,,https://www.vacpicks.com/vacuums/shark-matrix-plus-2-in-1/
+"Shark Navigator 2-in-1",Shark,"Shark Navigator 2-in-1",,,Yes,,No,"Cloud only",none,,,,https://www.vacpicks.com/vacuums/shark-navigator-2-in-1/
+"Shark Navigator AV2120",Shark,"Shark Navigator AV2120",,LiDAR,Yes,none,No,"Cloud only",none,,,,https://www.vacpicks.com/vacuums/shark-navigator-av2120/
+"Shark Navigator RV2110",Shark,"Shark Navigator RV2110",,,No,none,No,"Cloud only",none,,,,https://www.vacpicks.com/vacuums/shark-navigator-rv2110/
+"Shark PowerDetect NeverTouch",Shark,"Shark PowerDetect NeverTouch",,LiDAR,Yes,,No,"Cloud only",none,,,,https://www.vacpicks.com/vacuums/shark-powerdetect-nevertouch/
+"Shark PowerDetect NeverTouch Pro",Shark,"Shark PowerDetect NeverTouch Pro",,LiDAR,Yes,vibrating,No,"Cloud only",none,"3D structured light",120,,https://www.vacpicks.com/vacuums/shark-powerdetect-nevertouch-pro/
+"Shark PowerDetect ThermaCharged NeverTouch Pro",Shark,"Shark PowerDetect ThermaCharged NeverTouch Pro",,LiDAR,Yes,,No,"Cloud only",none,,,,https://www.vacpicks.com/vacuums/shark-powerdetect-thermacharged-nevertouch-pro/
+"Shark PowerDetect UV Reveal 2-in-1",Shark,"Shark PowerDetect UV Reveal 2-in-1",,,Yes,sonic,No,"Cloud only",none,,,,https://www.vacpicks.com/vacuums/shark-powerdetect-uv-reveal-2-in-1/
+"SwitchBot K11+ Pro",SwitchBot,"SwitchBot K11+ Pro",12000,LiDAR,Yes,static,No,Partial,none,,,,https://www.vacpicks.com/vacuums/switchbot-k11-pro/
+"Tikom G8000 Max",Tikom,"Tikom G8000 Max",5000,,No,,No,"Cloud only",none,,150,,https://www.vacpicks.com/vacuums/tikom-g8000-max/
+"Tikom L8000 Pro",Tikom,"Tikom L8000 Pro",6000,,No,,No,"Cloud only",none,,150,,https://www.vacpicks.com/vacuums/tikom-l8000-pro/
+"Viomi SE",Viomi,"Viomi SE",2200,LiDAR,No,vibrating,Yes,Local,"ADB (no soldering)",none,150,3irobotix,https://www.vacpicks.com/vacuums/viomi-se/
+"Viomi V6",Viomi,"Viomi V6",2600,LiDAR,No,vibrating,Yes,Local,"ADB (no soldering)",none,150,3irobotix,https://www.vacpicks.com/vacuums/viomi-v6/
+"Xiaomi 1C",Xiaomi,"Xiaomi 1C",2500,vSLAM,No,vibrating,Yes,Local,"UART (solder)",none,150,"Allwinner R828",https://www.vacpicks.com/vacuums/xiaomi-1c/
+"Xiaomi 1T",Xiaomi,"Xiaomi 1T",3000,LiDAR,No,vibrating,Yes,Local,"UART (solder)",none,150,"Allwinner R828",https://www.vacpicks.com/vacuums/xiaomi-1t/
+"Xiaomi P2148",Xiaomi,"Xiaomi P2148",4000,LiDAR,No,vibrating,Yes,Local,"UART (solder)",none,150,"Allwinner R828",https://www.vacpicks.com/vacuums/xiaomi-p2148/
+"Xiaomi Robot Vacuum-Mop 2 Ultra",Xiaomi,"Xiaomi Robot Vacuum-Mop 2 Ultra",4000,LiDAR,No,vibrating,Yes,Local,"UART (solder)",none,180,"Allwinner R828",https://www.vacpicks.com/vacuums/xiaomi-robot-vacuum-mop-2-ultra/
+"Xiaomi V1",Xiaomi,"Xiaomi V1",1800,LiDAR,No,none,Yes,Local,OTA,none,150,"Allwinner R16",https://www.vacpicks.com/vacuums/xiaomi-v1/
+"Xiaomi Vacuum-Mop P",Xiaomi,"Xiaomi Vacuum-Mop P",2100,LiDAR,No,vibrating,Yes,Local,"ADB (no soldering)",none,150,3irobotix,https://www.vacpicks.com/vacuums/xiaomi-vacuum-mop-p/
+"Xiaomi X10 Plus",Xiaomi,"Xiaomi X10 Plus",4000,LiDAR,Yes,rotating-lift,Yes,Local,"UART (solder)",none,180,"Allwinner A133",https://www.vacpicks.com/vacuums/xiaomi-x10-plus/

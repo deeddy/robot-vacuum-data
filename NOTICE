@@ -1,0 +1,17 @@
+NOTICE - sources
+
+1. Robot vacuum specifications and the compiled dataset
+   (c) vacpicks.com - https://www.vacpicks.com
+   Licensed under Creative Commons Attribution 4.0 International (CC BY 4.0).
+   See LICENSE.
+
+2. Valetudo root status
+   Fields: valetudo_rootable, root_method, and the root-dependent part of
+   cloud_free.
+   Source: Valetudo supported robots list - https://valetudo.cloud/
+   Compiled from public information; please credit Valetudo as the source of
+   root support. Valetudo does not endorse this project.
+
+3. Specifications
+   Compiled from manufacturer spec sheets and product pages. Product and brand
+   names are trademarks of their respective owners.

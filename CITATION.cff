@@ -1,0 +1,18 @@
+cff-version: 1.2.0
+title: VacPicks Robot Vacuum Dataset
+message: "If you use this dataset, please cite it and link to vacpicks.com."
+type: dataset
+authors:
+  - name: VacPicks
+url: "https://www.vacpicks.com/data/"
+repository-code: "https://github.com/deeddy/robot-vacuum-data"
+license: CC-BY-4.0
+version: "1.0.0"
+date-released: "2026-11-27"
+keywords:
+  - robot vacuum
+  - dataset
+  - Valetudo
+  - LiDAR
+  - smart home
+  - local control
