@@ -1,0 +1,108 @@
+{
+  "name": "robot-vacuum-data",
+  "title": "VacPicks Robot Vacuum Dataset",
+  "description": "Open dataset of robot vacuums: navigation, suction (Pa), self-empty dock, mop type, obstacle avoidance, battery, chipset, Valetudo root status and method, and cloud-free status. CC BY 4.0.",
+  "homepage": "https://www.vacpicks.com/data/",
+  "licenses": [
+    {
+      "name": "CC-BY-4.0",
+      "title": "Creative Commons Attribution 4.0 International",
+      "path": "https://creativecommons.org/licenses/by/4.0/"
+    }
+  ],
+  "keywords": [
+    "robot vacuum",
+    "robot vacuum specs",
+    "valetudo",
+    "lidar",
+    "local control",
+    "smart home",
+    "home automation"
+  ],
+  "resources": [
+    {
+      "name": "vacuums",
+      "title": "Robot vacuums (full dataset)",
+      "path": "https://www.vacpicks.com/data/vacuums.csv",
+      "format": "csv",
+      "mediatype": "text/csv",
+      "schema": {
+        "fields": [
+          {
+            "name": "name",
+            "type": "string",
+            "description": "Display name (brand + model)"
+          },
+          {
+            "name": "brand",
+            "type": "string"
+          },
+          {
+            "name": "model",
+            "type": "string"
+          },
+          {
+            "name": "suction_pa",
+            "type": "integer",
+            "description": "Rated suction in pascals"
+          },
+          {
+            "name": "navigation",
+            "type": "string",
+            "description": "LiDAR, vSLAM or gyro"
+          },
+          {
+            "name": "self_empty_dock",
+            "type": "string",
+            "description": "Yes or No"
+          },
+          {
+            "name": "mop",
+            "type": "string",
+            "description": "rotating-lift, rotating, roller, sonic, vibrating, static or none"
+          },
+          {
+            "name": "valetudo_rootable",
+            "type": "string",
+            "description": "Yes, Partial or No (from Valetudo's supported robots list)"
+          },
+          {
+            "name": "cloud_free",
+            "type": "string",
+            "description": "Local, Partial or Cloud only"
+          },
+          {
+            "name": "root_method",
+            "type": "string",
+            "description": "OTA, ADB, Fastboot, UART, Full teardown or none"
+          },
+          {
+            "name": "obstacle_avoidance",
+            "type": "string"
+          },
+          {
+            "name": "battery_min",
+            "type": "integer",
+            "description": "Rated runtime in minutes"
+          },
+          {
+            "name": "chipset",
+            "type": "string"
+          },
+          {
+            "name": "url",
+            "type": "string",
+            "description": "Model page on vacpicks.com"
+          }
+        ]
+      }
+    },
+    {
+      "name": "vacuums-json",
+      "title": "Full dataset (JSON, with license metadata)",
+      "path": "https://www.vacpicks.com/data/vacuums.json",
+      "format": "json",
+      "mediatype": "application/json"
+    }
+  ]
+}
