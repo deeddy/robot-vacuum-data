@@ -1,0 +1,23 @@
+{
+  "title": "Robot Vacuum Dataset: navigation, suction, mop type and Valetudo root status",
+  "upload_type": "dataset",
+  "description": "<p>Open dataset of 140 robot vacuums: navigation (LiDAR, vSLAM, gyro), suction (Pa), self-empty dock, mop type, obstacle avoidance, battery, chipset, Valetudo root status and root method, and whether each model works without the vendor cloud. CSV and JSON.</p><p>Maintained at <a href=\"https://www.vacpicks.com/data/\">vacpicks.com/data/</a>, where the same data powers a robot vacuum comparison. Root status is compiled from Valetudo's public supported robots list. Prices are not included.</p>",
+  "creators": [
+    { "name": "VacPicks" }
+  ],
+  "license": "cc-by-4.0",
+  "access_right": "open",
+  "keywords": [
+    "robot vacuum",
+    "Valetudo",
+    "LiDAR",
+    "local control",
+    "smart home",
+    "home automation",
+    "dataset"
+  ],
+  "related_identifiers": [
+    { "identifier": "https://www.vacpicks.com/data/", "relation": "isSupplementTo", "scheme": "url" },
+    { "identifier": "https://github.com/deeddy/robot-vacuum-data", "relation": "isSupplementTo", "scheme": "url" }
+  ]
+}
